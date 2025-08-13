@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Boostrap Carosle</title>
+
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"> </script>
+
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"> </script>
+    <style>
+        .carousel-inner .item img {
+            width: 100%;
+            height: 800px;
+            object-fit: cover;
+            margin: auto;
+        }
+
+        #mycarousel {
+            margin: auto;
+            max-width: 100%;
+
+        }
+    </style>
+</head>
+
+
+
+<body>
+    <div class="container">
+        <h2>carousel example</h2>
+
+        <div id="mycarousel" class="carousel slide">
+
+            <ol class="carousel-indicators">
+                <li data-target="#mycarousel" data-slide-to="0" class="active"></li>
+                <li data-target="#mycarousel" data-slide-to="1"></li>
+                </li>
+                <li data-target="#mycarousel" data-slide-to="2"></li>
+
+
+            </ol>
+
+            <div class="carousel-inner">
+                <div class="item active">
+                    <img src="p1.png" alt="">
+                </div>
+
+                <div class="item">
+                    <img src="p2.jpeg" alt="">
+                </div>
+
+                <div class="item ">
+                    <img src="istockphoto-1312128591-612x612.jpg" alt="">
+
+                </div>
+
+            </div>
+
+
+            <a class="left carousel-control" href="#mycarousel" data-slide="prev">
+                <span class="glyphicon glyphicon-chevron-left"></span>
+            </a>
+            <a class="right carousel-control" href="#mycarousel" data-slide="next">
+                <span class="glyphicon glyphicon-chevron-right"></span>
+            </a>
+
+        </div>
+    </div>
+</body>
+
+</html>
